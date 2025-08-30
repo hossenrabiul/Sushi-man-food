@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link type="icon" rel="image/png" href="./public//sushi.png" />
+    <title>Sushiman</title>
+    <link rel="stylesheet" href="./src/CSS/style.css" />
+    <!-- <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> -->
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <nav class="header__nav">
+        <div class="header__logo">
+          <h4 data-aos="fade-up">Sushiman</h4>
+          <div class="header__logo-overlay"></div>
+        </div>
+        <ul data-aos="fade-up" class="header__menu">
+          <li>
+            <a href="#menu"> menu </a>
+          </li>
+          <li>
+            <a href="#foods"> Foods </a>
+          </li>
+          <li>
+            <a href="#services"> Services </a>
+          </li>
+          <li>
+            <a href="#services"> About Us </a>
+          </li>
+          <li>
+            <img src="./src/assets/search.svg" alt="" />
+          </li>
+        </ul>
+
+        <ul class="header__menu-mobile">
+          <li>
+            <img src="./src/assets/menu.svg" alt="menu" />
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <!-- Hero -->
+    <section>
+      <div class="hero">
+        <div class="hero-image">
+          <img src="./src/assets/sushi-1.png" alt="" />
+          <h2>
+            日 <br />
+            本 <br />
+            食
+          </h2>
+          <div class="hero__image-overlay"></div>
+        </div>
+        <div class="hero-content">
+          <div class="hero-content-info">
+            <h1 data-aos="fade-up">Feel the taste of the japanese foods</h1>
+            <p>
+              Feel the taste of the most popular japanese food anytime and
+              anywhere
+            </p>
+            <div class="hero-content__buttons">
+              <button class="hero-content__order-button">Order Now</button>
+              <button class="hero-content__play-button">
+                <img src="/src/assets/play-circle.svg" alt="" />
+                how to order
+              </button>
+            </div>
+          </div>
+          <div class="hero-content__testimonial">
+            <div class="hero-content__customer flex-center">
+              <h4>24<span>k+</span></h4>
+              <p>Customer Happy</p>
+            </div>
+            <div class="hero-content__user-review">
+              <img src="./src/assets/user.png" alt="" />
+              <p>
+                This is the best japanese food delevary services that ever
+                existed
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Us -->
+    <section class="about-us" id="about-us">
+      <div class="about-us-image">
+        <div class="about-us__image-sushi3">
+          <img src="./src/assets/sushi-3.png" alt="" />
+        </div>
+        <button class="about-us__image-button">
+          Learn More
+          <img src="./src/assets/arrow-up-right.svg" alt="learn more" />
+        </button>
+        <div class="about-us__image-sushi2">
+          <img src="./src/assets/sushi-2.png" alt="" />
+        </div>
+      </div>
+      <div class="about-us-content">
+        <p class="title">Sushi japaneseかきくけこ</p>
+        <h1 class="headline">
+          Our mission is to bring the best japanese flavours to you
+        </h1>
+        <p class="description">
+          We provie the best japanese foods, our mission is to provide the best
+          japanese all over the world.so taste the best japanese food anytime
+          and anywhere ..
+        </p>
+      </div>
+    </section>
+    <!-- Popular -->
+    <section class="popular-foods" id="menu">
+      <h1 class="popular-foods__title">Popular Food / カ ナ</h1>
+      <div class="popular-foods__filter-buttons">
+        <button class="popular-foods__filter-button active">All</button>
+        <button class="popular-foods__filter-button">
+          sushi
+          <img src="./src/assets/sushi-6.png" alt="" />
+        </button>
+        <button class="popular-foods__filter-button">
+          Remen
+          <img src="./src/assets/sushi-7.png" alt="" />
+        </button>
+        <button class="popular-foods__filter-button">
+          Udon
+          <img src="./src/assets/sushi-8.png" alt="" />
+        </button>
+        <button class="popular-foods__filter-button">
+          Danggo
+          <img src="./src/assets/sushi-9.png" alt="" />
+        </button>
+        <button class="popular-foods__filter-button">Others</button>
+      </div>
+      <div class="popular-foods__catalouge">
+        <article class="popular-foods__card">
+          <img class="image" src="./src/assets/sushi-12.png" alt="" />
+          <p class="popular-foods__card-title">Chue Sushi</p>
+          <div class="popular-foods__card-details">
+            <div class="popular-foods__card-rating">
+              <img src="./src/assets/star.svg" alt="" />
+              <p>4.8</p>
+            </div>
+            <p class="popular-foods__card-price">$21.00</p>
+          </div>
+        </article>
+        <article class="popular-foods__card unique">
+          <img class="image" src="./src/assets/sushi-11.png" alt="" />
+          <p class="popular-foods__card-title">Original Sushi</p>
+          <div class="popular-foods__card-details">
+            <div class="popular-foods__card-rating">
+              <img src="./src/assets/star.svg" alt="" />
+              <p>4.2</p>
+            </div>
+            <p class="popular-foods__card-price">$17.00</p>
+          </div>
+        </article>
+        <article class="popular-foods__card">
+          <img class="image" src="./src/assets/sushi-10.png" alt="" />
+          <p class="popular-foods__card-title">Lemen Legenda</p>
+          <div class="popular-foods__card-details">
+            <div class="popular-foods__card-rating">
+              <img src="./src/assets/star.svg" alt="" />
+              <p>3.8</p>
+            </div>
+            <p class="popular-foods__card-price">$28.00</p>
+          </div>
+        </article>
+      </div>
+      <button class="popular-foods__button">
+        Explore More
+        <img src="./src/assets/arrow-right.svg" alt="arrow right" />
+      </button>
+    </section>
+
+    <section class="trending" id="food">
+      <div class="trending-item">
+        <p class="trending-sub-title">what's trending here ひらがな</p>
+        <h1 class="trending-title">japanese Sushi</h1>
+        <p class="trending-description">Feel the taste of the best japanese foods</p>
+        <ul class="trending-list">
+          <li>
+            <div class="trending-list-image">
+              <img src="./src/assets/check.svg" alt="" />
+            </div>
+            <p>Make Sushi</p>
+          </li>
+          <li>
+            <div class="trending-list-image">
+              <img src="./src/assets/check.svg" alt="" />
+            </div>
+            <p>OshizuSushi</p>
+          </li>
+          <li>
+            <div class="trending-list-image">
+              <img src="./src/assets/check.svg" alt="" />
+            </div>
+            <p>Uramaki Sushi</p>
+          </li>
+          <li>
+            <div class="trending-list-image">
+              <img src="./src/assets/check.svg" alt="" />
+            </div>
+            <p>Uganda Sushi</p>
+          </li>
+          <li>
+            <div class="trending-list-image">
+              <img src="./src/assets/check.svg" alt="" />
+            </div>
+            <p>Healthy Sushi</p>
+          </li>
+          <li>
+            <div class="trending-list-image">
+              <img src="./src/assets/check.svg" alt="" />
+            </div>
+            <p>Feel Sushi</p>
+          </li>
+        </ul>
+      </div>
+      <div class="trending-item image">
+        <img src="./src/assets/sushi-5.png" alt="" />
+      </div>
+      <div class="trending-item image">
+        <img src="./src/assets/sushi-4.png" alt="" />
+      </div>
+      <div class="trending-item">
+        <p class="trending-sub-title">what's trending here ひらがな</p>
+        <h1 class="trending-title">japanese Sushi</h1>
+        <p class="trending-description">Feel the taste of the best japanese foods</p>
+        <ul class="trending-list">
+          <li>
+            <div class="trending-list-image">
+              <img src="./src/assets/check.svg" alt="" />
+            </div>
+            <p>Make Sushi</p>
+          </li>
+          <li>
+            <div class="trending-list-image">
+              <img src="./src/assets/check.svg" alt="" />
+            </div>
+            <p>OshizuSushi</p>
+          </li>
+          <li>
+            <div class="trending-list-image">
+              <img src="./src/assets/check.svg" alt="" />
+            </div>
+            <p>Uramaki Sushi</p>
+          </li>
+          <li>
+            <div class="trending-list-image">
+              <img src="./src/assets/check.svg" alt="" />
+            </div>
+            <p>Uganda Sushi</p>
+          </li>
+          <li>
+            <div class="trending-list-image">
+              <img src="./src/assets/check.svg" alt="" />
+            </div>
+            <p>Healthy Sushi</p>
+          </li>
+          <li>
+            <div class="trending-list-image">
+              <img src="./src/assets/check.svg" alt="" />
+            </div>
+            <p>Feel Sushi</p>
+          </li>
+        </ul>
+      </div>
+      
+    </section>
+    <script src="./src/JS/style.js" type="module"></script>
+    <!-- <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> -->
+  </body>
+</html>
